@@ -1,6 +1,6 @@
 module github.com/arvo-health/kit
 
-go 1.25.0
+go 1.26.12
 
 require (
 	github.com/go-playground/locales v0.14.1
